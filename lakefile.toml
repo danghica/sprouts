@@ -1,0 +1,24 @@
+name = "sprouts"
+version = "0.1.0"
+defaultTargets = ["Sprouts"]
+
+[[require]]
+name = "cjrminus"
+git = "https://github.com/danghica/cjr-minus.git"
+rev = "31fd8f0f46fc6dcfa742f5c2b69654c12bb6f997"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.24.0"
+
+[[lean_lib]]
+name = "Sprouts"
+
+[[lean_exe]]
+name = "emit-sprouts"
+root = "Emit"
+
+[[lean_exe]]
+name = "test-sprouts"
+root = "Test"

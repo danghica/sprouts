@@ -1,0 +1,9 @@
+{
+  "provider": "railway",
+  "project_id": "d5dc9c39-a10e-47ee-88e4-8709b910a8f0",
+  "environment_id": "fef602b3-8edd-4cfc-8946-cc5fe8d8079b",
+  "service_id": "c937ea4d-4b77-4676-9a1e-43319f0269bd",
+  "volume_id": "b7dd8016-d57b-4adb-a32d-0f77df9ad924",
+  "deployment_id": "5f0d5b58-6ed8-4ccb-9b6e-4f7fe2a243bc",
+  "url": "https://sprouts-production.up.railway.app"
+}

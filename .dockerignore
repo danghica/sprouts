@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!THIRD_PARTY.md
+!generated/
+!generated/engine.cj
+!native/
+!native/Host.cj
+!web/
+!web/**
+!scripts/
+!scripts/entrypoint.sh

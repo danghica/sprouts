@@ -1,0 +1,15 @@
+.lake/
+build/
+.env*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+.DS_Store
+.railway/*
+!.railway/railway.ts
+!.railway/README.md
+node_modules/
+*.sqlite*
+*.log

@@ -1,0 +1,12 @@
+{
+  "name": "sprouts-tools",
+  "private": true,
+  "description": "Build and deployment tooling for the CJR Sprouts game",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test:native": "node scripts/build.mjs test",
+    "test:http": "node scripts/http-test.mjs",
+    "start": "node scripts/build.mjs serve"
+  },
+  "devDependencies": { "railway": "3.17.0" }
+}
